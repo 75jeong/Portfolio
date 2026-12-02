@@ -2107,6 +2107,10 @@ html[data-aw] .case .cs-hero .cs-cover.cs-cover-ph{height:min(var(--ph,517px),80
 <style id="wk-expand-css">
 .wk-xp{position:fixed;inset:0;z-index:9999;pointer-events:none;will-change:clip-path}
 </style>
+<style id="thumb-contain">
+/* 썸네일은 카드 크기(화면 크기)에 맞춰 전체가 보이게: 잘라내지 않고 바탕색으로 채운다 */
+html[data-aw] #cases .bento-cases .bc .bc-media>img,html[data-aw] #cases .bento-cases .bc .bc-media.cv23>img{object-fit:contain!important;object-position:50% 50%!important}
+</style>
 <style id="work-page">
 html[data-aw]{--wk-top:102px}
 @media (max-width:767px){html[data-aw]{--wk-top:80px}}
@@ -2151,7 +2155,7 @@ html[data-aw] .wk-main .case .cs-hero .cs-cover.cs-cover-ph{top:var(--wk-top);bo
 </div>
 <nav class="menu-nav" aria-label="sections (mobile)">
 <a href="/#top" data-top="1"><span class="ja">トップ</span><span class="en">Top</span><span class="ko">처음으로</span></a>
-<a href="/projects"><span class="ja">作品</span><span class="en">Work</span><span class="ko">작업</span></a>
+<a href="/projects"><span class="ja">仕事</span><span class="en">Work</span><span class="ko">작업</span></a>
 <a href="/#how"><span class="ja">大切にしていること</span><span class="en">What I value</span><span class="ko">중요하게 생각하는 점</span></a>
 <a href="/#works"><span class="ja">その他の仕事</span><span class="en">Other work</span><span class="ko">그 밖의 작업</span></a>
 <a href="/#career"><span class="ja">経歴</span><span class="en">Career</span><span class="ko">경력</span></a>
@@ -3373,7 +3377,7 @@ window.__REEL={"rlwrld": [["/assets/work/hv-rlwrld-2.webp", "50% 50%", 1], ["/as
   function pos(s){var m=(s||'50% 50%').split(' ');return [parseFloat(m[0])/100,parseFloat(m[1]||m[0])/100]}
   var cur=null,raf=0,A=null,B=null,t0=0,phase=0,k=0,list=[],bgc=[0,0,0],W=0,H=0;
   var DUR=window.__RIP_DUR||700,HOLD=750;
-  function setFrame(slot,f){var c=f.c;var ca=W/H,ia=c.w/c.h,s=ia>ca?[ca/ia,1]:[1,ia/ca];var o=pos(f.pos);
+  function setFrame(slot,f){var c=f.c;var ca=W/H,ia=c.w/c.h,s=ia>ca?[1,ia/ca]:[ca/ia,1];/* contain: 카드 비율이 바뀌어도 이미지 전체가 보이게 */var o=pos(f.pos);
     gl.activeTexture(slot?gl.TEXTURE1:gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,c.t);
     gl.uniform2f(slot?U.sB:U.sA,s[0],s[1]);gl.uniform2f(slot?U.oB:U.oA,o[0],o[1]);gl.uniform1f(slot?U.zB:U.zA,f.z||1)}
   function frame(now){
