@@ -59,6 +59,11 @@ html[data-aw] .wk-main .case .cs-nav a.cs-nv{text-decoration:none;color:inherit}
 html[data-aw] .wk-bar .toggles{display:flex;align-items:center;gap:8px}
 @media (max-width:767px){html[data-aw] .wk-bar .wk-all{display:none!important}html[data-aw] .wk-main .case .cs-hero{margin-top:0!important}html[data-aw] .wk-main .case .cs-hero .cs-cover{top:calc(var(--wk-top,80px) + 8px);height:calc(50% - var(--wk-top,80px)/2)}}
 @media (min-width:768px){html[data-aw] .wk-bar .wk-all{display:inline-flex!important}}
+html.wk-enter body.wk::after{content:"";position:fixed;inset:0;z-index:9998;background:var(--wk-cbg);pointer-events:none;animation:wkFade .5s .06s cubic-bezier(.23,1,.32,1) forwards}
+@keyframes wkFade{to{opacity:0;visibility:hidden}}
+html.wk-enter .wk-main .case .cs-hero .cs-cover{animation:wkCov .8s cubic-bezier(.16,1,.3,1) both}
+@keyframes wkCov{from{scale:.92}}
+@media (prefers-reduced-motion:reduce){html.wk-enter body.wk::after{animation:none;display:none}html.wk-enter .wk-main .case .cs-hero .cs-cover{animation:none}}
 html[data-aw] body.wk section.contact-v{margin:var(--aw-frame)!important}
 html[data-aw] .wk-main .case .cs-hero .cs-cover.cs-cover-ph{top:var(--wk-top);bottom:48px;height:min(var(--ph,517px),calc(100% - var(--wk-top) - 48px))}
 @media (max-width:767px){html[data-aw] .wk-main .case .cs-hero .cs-cover.cs-cover-ph{bottom:auto;height:min(var(--ph,517px),46%)}}
@@ -83,7 +88,9 @@ for k, m in enumerate(arts):
         else:
             mm = re.search(r'(<title>.*?)<script>location\.replace', old, re.S); meta = mm.group(1) if mm else ''
     meta = re.sub(r'<script>location\.replace.*', '', meta, flags=re.S)
-    page = ('<!doctype html>\n' + html_open + '\n<head>\n<!--wk-meta-->' + meta.strip() + '<!--/wk-meta-->\n' + head + css + '\n</head>\n'
+    cm = re.search(r'--cbg:(#[0-9A-Fa-f]{3,8})', art); cbg = cm.group(1) if cm else '#0B0C0F'
+    enter = ('<script>(function(){document.documentElement.style.setProperty("--wk-cbg","%s");try{if(sessionStorage.getItem("aw-expand")==="%s"){sessionStorage.removeItem("aw-expand");document.documentElement.classList.add("wk-enter")}}catch(e){}})()</script>\n' % (cbg, id))
+    page = ('<!doctype html>\n' + html_open + '\n<head>\n' + enter + '<!--wk-meta-->' + meta.strip() + '<!--/wk-meta-->\n' + head + css + '\n</head>\n'
             + body_open.replace('<body', '<body', 1).replace('>', ' data-wk="%s">' % id, 1).replace('<body data-wk', '<body class="wk" data-wk', 1) + '\n' + sprite + '\n' + bar + '\n' + menu
             + '\n<div class="hero" hidden></div><div hidden aria-hidden="true"><a id="home-link" href="/"></a></div><main class="sheet-body wk-main">' + art + '</main>\n' + footer + '\n' + scripts
             + '\n<script>(function(){var a=document.querySelector(".wk-main .case");if(window.rwPixel&&a)window.rwPixel(a)})()</script>\n</body>\n</html>\n')
