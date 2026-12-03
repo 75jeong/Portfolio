@@ -2107,6 +2107,12 @@ html[data-aw] .case .cs-hero .cs-cover.cs-cover-ph{height:min(var(--ph,517px),80
 <style id="wk-expand-css">
 .wk-xp{position:fixed;inset:0;z-index:9999;pointer-events:none;will-change:clip-path}
 </style>
+<style id="feat-wide">
+/* 큰 화면에서도 SELECTED WORK가 화면 폭을 넓게 쓰도록 (본문 최대폭 제한 해제) */
+@media (min-width:1100px){
+  html[data-aw] #cases .bento-cases.aw-feat{width:auto!important;max-width:none!important;margin-inline:calc(50% - 50vw + var(--gutter))!important}
+}
+</style>
 <style id="work-page">
 html[data-aw]{--wk-top:102px}
 @media (max-width:767px){html[data-aw]{--wk-top:80px}}
