@@ -1,11 +1,32 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>404 | Jeong Jinho Portfolio</title><meta name="robots" content="noindex">
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>404 | aftworks</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0B0C0F">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon-2026.svg"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<style>@font-face{font-family:'Paperlogy';src:url('/assets/fonts/Paperlogy-4Regular.v3.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'Paperlogy';src:url('/assets/fonts/Paperlogy-7Bold.v3.woff2') format('woff2');font-weight:700;font-display:swap}@font-face{font-family:'Paperlogy';src:url('/assets/fonts/Paperlogy-8ExtraBold.v3.woff2') format('woff2');font-weight:800;font-display:swap}:root{color-scheme:dark}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0E1013;color:#ECEEF2;font-family:"Paperlogy",system-ui,"Hiragino Sans","Noto Sans JP","Noto Sans KR",sans-serif;padding:24px;text-align:center}
-b{display:block;font-size:4rem;letter-spacing:-.04em}p{color:#9BA2AE;line-height:1.8}a{color:#ECEEF2}/* 8pt grid: every margin, padding, gap and radius is a multiple of 8px; fluid values step at 768 / 1200px. Press G to show the grid. */
-body.grid8::after{content:"";position:fixed;inset:0;z-index:99999;pointer-events:none;background-image:linear-gradient(to bottom,rgba(255,0,80,.14) 1px,transparent 1px),linear-gradient(to right,rgba(255,0,80,.14) 1px,transparent 1px);background-size:8px 8px}
+<style>@font-face{font-family:'Paperlogy';src:url('/assets/fonts/Paperlogy-4Regular.v3.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:'Paperlogy';src:url('/assets/fonts/Paperlogy-6SemiBold.v3.woff2') format('woff2');font-weight:600;font-display:swap}@font-face{font-family:'Paperlogy';src:url('/assets/fonts/Paperlogy-8ExtraBold.v3.woff2') format('woff2');font-weight:800;font-display:swap}
+:root{color-scheme:dark;--bg:#0B0C0F;--ink:#EEF0F3;--muted:#9BA2AE;--accent:#FF4800;--frame:20px;--r:32px}
+@media (max-width:767px){:root{--frame:12px;--r:24px}}
+*{box-sizing:border-box}html{background:var(--bg)}
+body{margin:0;min-height:100svh;padding:var(--frame);background:var(--bg);color:var(--ink);font-family:"Paperlogy",system-ui,"Hiragino Sans","Noto Sans JP","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased}
+.f{min-height:calc(100svh - 2 * var(--frame));border-radius:var(--r);background:var(--accent);display:grid;grid-template-rows:auto 1fr auto;padding:clamp(20px,3vw,40px);overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none;padding-block:12px;margin-block:-12px}
+.c{align-self:center}
+.n{display:block;font-weight:800;font-size:clamp(7rem,28vw,22rem);line-height:.8;letter-spacing:-.06em}
+.m{margin:24px 0 0;font-size:clamp(1rem,1.6vw,1.375rem);line-height:1.6;font-weight:600}
+.m span{display:block}.m span+span{font-weight:400;opacity:.85}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 15px/1 inherit;text-decoration:none;transition:background .25s,color .25s}
+.btn.p{background:var(--ink);color:#15171C}.btn.s{background:rgba(255,255,255,.18);color:var(--ink)}
+.btn:hover{background:#15171C;color:var(--ink)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.foot{font-size:12px;letter-spacing:.12em;text-transform:uppercase}
 </style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body><main><b>404</b><p>ページが見つかりません · Page not found · 페이지를 찾을 수 없어요</p><p><a href="/">Jeong Jinho Portfolio →</a></p></main></body></html>
+<body><div class="f">
+<div class="top"><a class="logo" href="/">aftworks</a></div>
+<main class="c"><h1 class="n">404</h1>
+<p class="m"><span>ページが見つかりません。</span><span>Page not found · 페이지를 찾을 수 없습니다.</span></p>
+<div class="act"><a class="btn p" href="/">Home ↗</a><a class="btn s" href="/projects">Projects ↗</a></div></main>
+<p class="foot">Jeong Jinho · Product / UI/UX Designer</p>
+</div></body></html>

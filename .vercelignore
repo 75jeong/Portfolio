@@ -1,3 +1,12 @@
 # design notes for AI tools, not part of the public site
 DESIGN.md
 CLAUDE.md
+README.md
+# 작업용 폴더: 공개하지 않는다
+tools
+src
+old
+cv
+Claude outputs
+_archive
+.DS_Store

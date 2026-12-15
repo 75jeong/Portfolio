@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """케이스 상세 페이지(work/<id>.html)를 index.html에서 생성한다.
 사용법: 레포 루트에서  python3 tools/build-work.py
-index.html의 케이스 본문(.case-store)을 고친 뒤 다시 실행하면 상세 페이지가 갱신된다."""
-import re, os, sys, html as H
+케이스 본문은 src/cases.html(배포하지 않음)에 있다. 고친 뒤 다시 실행하면 상세 페이지가 갱신된다.
+공통 CSS와 큰 스크립트는 assets/wk/*.<hash>.css|js 로 빼서 페이지 사이에서 캐시되게 한다."""
+import re, os, sys, json, hashlib, shutil, html as H
 ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
 src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
 
@@ -24,6 +25,8 @@ head = re.sub(r'<link rel="canonical"[^>]*>\s*', '', head)
 head = re.sub(r'<script type="application/ld\+json">.*?</script>', '', head, flags=re.S)
 # 상세 페이지에는 로딩 화면이 없으므로 항상 바로 열린 상태로 시작한다 (스크롤 잠김 방지)
 head = head.replace("r.classList.add('motion','loading')", "r.classList.add('motion','pf-direct')")
+# 상세 페이지의 케이스 제목은 h1 (스타일은 h3와 같게)
+head = head.replace('.meta h3', '.meta :is(h3,h1)').replace('.cs-hero h3', '.cs-hero :is(h3,h1)')
 html_open = re.search(r'<html[^>]*>', src).group(0)
 body = src[head_end:]
 body_open = re.search(r'<body[^>]*>', body).group(0)
@@ -43,7 +46,8 @@ bar = bar.replace('class="bar noprint"', 'class="bar noprint wk-bar"')
 bar = re.sub(r'<a class="mark" href="#top" id="home-link" aria-label="[^"]*">', '<a class="mark" href="/" aria-label="aftworks, Jeong Jinho: home">', bar)
 menu = re.sub(r'<a href="#([a-z]+)"', r'<a href="/#\1"', menu)
 
-store, _, _ = block(body, r'<div class="case-store"', 'div')
+srcf = os.path.join(ROOT, 'src', 'cases.html')
+store = open(srcf, encoding='utf-8').read() if os.path.exists(srcf) else block(body, r'<div class="case-store"', 'div')[0]
 arts = [m for m in re.finditer(r'<article class="case[^"]*" id="([^"]+)"', store)]
 ids = [m.group(1) for m in arts]
 
@@ -69,6 +73,31 @@ html[data-aw] .wk-main .case .cs-hero .cs-cover.cs-cover-ph{top:var(--wk-top);bo
 @media (max-width:767px){html[data-aw] .wk-main .case .cs-hero .cs-cover.cs-cover-ph{bottom:auto;height:min(var(--ph,517px),46%)}}
 </style>'''
 
+# ---- 공통 CSS/JS를 파일로 (해시 이름 → Vercel 1년 캐시와 충돌하지 않음) ----
+WK = os.path.join(ROOT, 'assets', 'wk'); os.makedirs(WK, exist_ok=True)
+keep = set()
+def emit(name, ext, text):
+    h = hashlib.sha1(text.encode('utf-8')).hexdigest()[:10]
+    fn = '%s.%s.%s' % (name, h, ext); keep.add(fn)
+    fp = os.path.join(WK, fn)
+    if not os.path.exists(fp): open(fp, 'w', encoding='utf-8').write(text)
+    return '/assets/wk/' + fn
+def rel(c):  # CSS는 assets/wk/ 에서 읽히므로 상대 경로로
+    for q in ["'", '"', '']: c = c.replace('url(%s/assets/' % q, 'url(%s../' % q)
+    return c
+styles = re.findall(r'<style[^>]*>(.*?)</style>', head, re.S)
+first = head.find('<style')
+head = re.sub(r'<style[^>]*>.*?</style>\s*', '', head, flags=re.S)
+css_url = emit('site', 'css', rel('\n'.join(styles) + '\n' + re.sub(r'</?style[^>]*>', '', css)))
+head = head[:first] + '<link rel="stylesheet" href="%s">\n' % css_url + head[first:]
+css = ''
+def ext_script(m):
+    attrs, code = m.group(1), m.group(2)
+    if 'src=' in attrs or 'type=' in attrs or len(code) < 1500: return m.group(0)
+    nm = re.search(r'id="([^"]+)"', attrs); nm = nm.group(1) if nm else 'js'
+    return '<script%s src="%s"></script>' % (attrs, emit(nm, 'js', code))
+scripts = re.sub(r'<script\b([^>]*)>(.*?)</script>', ext_script, scripts, flags=re.S)
+
 stub_dir = os.path.join(ROOT, 'work')
 for k, m in enumerate(arts):
     id = m.group(1)
@@ -77,7 +106,7 @@ for k, m in enumerate(arts):
     prev, nxt = ids[(k - 1) % len(ids)], ids[(k + 1) % len(ids)]
     art = re.sub(r'<button type="button" class="cs-nv cs-prev" data-sheet-step="-1">(.*?)</button>', r'<a class="cs-nv cs-prev" href="/work/%s">\1</a>' % prev, art, flags=re.S)
     art = re.sub(r'<button type="button" class="cs-nv cs-next" data-sheet-step="1">(.*?)</button>', r'<a class="cs-nv cs-next" href="/work/%s">\1</a>' % nxt, art, flags=re.S)
-    art = art.replace('<h3', '<h1 class="wk-h"', 1).replace('</h3>', '</h1>', 1) if False else art
+    art = re.sub(r'<h3>(.*?)</h3>', r'<h1 class="wk-h">\1</h1>', art, count=1, flags=re.S)
     # 페이지 메타: 기존 work/<id>.html의 메타를 이어받는다
     meta = ''
     p = os.path.join(stub_dir, id + '.html')
@@ -88,11 +117,23 @@ for k, m in enumerate(arts):
         else:
             mm = re.search(r'(<title>.*?)<script>location\.replace', old, re.S); meta = mm.group(1) if mm else ''
     meta = re.sub(r'<script>location\.replace.*', '', meta, flags=re.S)
+    tt = re.search(r'<h1 class="wk-h">(.*?)</h1>', art, re.S); name = re.sub(r'<[^>]+>', '', tt.group(1)).strip() if tt else id
+    ke = re.search(r'<p class="kicker en">(.*?)</p>', art, re.S); desc = H.unescape(re.sub(r'<[^>]+>', '', ke.group(1))).strip() if ke else ''
+    yr = re.search(r'<span class="no">(\d{4})', art)
+    ldj = {"@context": "https://schema.org", "@type": "CreativeWork", "name": name, "description": desc,
+           "url": "https://www.aftworks.com/work/" + id, "image": "https://www.aftworks.com/assets/og/work-%s.jpg" % id,
+           "inLanguage": ["ja", "en", "ko"], "isPartOf": {"@id": "https://www.aftworks.com/#website"},
+           "creator": {"@type": "Person", "@id": "https://www.aftworks.com/#person", "name": "Jeong Jinho", "url": "https://www.aftworks.com/"}}
+    if yr: ldj["dateCreated"] = yr.group(1)
+    ldtag = '<script type="application/ld+json">%s</script>\n' % json.dumps(ldj, ensure_ascii=False)
     cm = re.search(r'--cbg:(#[0-9A-Fa-f]{3,8})', art); cbg = cm.group(1) if cm else '#0B0C0F'
     enter = ('<script>(function(){document.documentElement.style.setProperty("--wk-cbg","%s");try{if(sessionStorage.getItem("aw-expand")==="%s"){sessionStorage.removeItem("aw-expand");document.documentElement.classList.add("wk-enter")}}catch(e){}})()</script>\n' % (cbg, id))
-    page = ('<!doctype html>\n' + html_open + '\n<head>\n' + enter + '<!--wk-meta-->' + meta.strip() + '<!--/wk-meta-->\n' + head + css + '\n</head>\n'
+    page = ('<!doctype html>\n' + html_open + '\n<head>\n' + enter + '<!--wk-meta-->' + meta.strip() + '<!--/wk-meta-->\n' + ldtag + head + css + '\n</head>\n'
             + body_open.replace('<body', '<body', 1).replace('>', ' data-wk="%s">' % id, 1).replace('<body data-wk', '<body class="wk" data-wk', 1) + '\n' + sprite + '\n' + bar + '\n' + menu
             + '\n<div class="hero" hidden></div><div hidden aria-hidden="true"><a id="home-link" href="/"></a></div><main class="sheet-body wk-main">' + art + '</main>\n' + footer + '\n' + scripts
             + '\n<script>(function(){var a=document.querySelector(".wk-main .case");if(window.rwPixel&&a)window.rwPixel(a)})()</script>\n</body>\n</html>\n')
     open(p, 'w', encoding='utf-8').write(page)
-print('built', len(ids), 'pages')
+arch = os.path.join(ROOT, '_archive', 'assets-wk'); os.makedirs(arch, exist_ok=True)
+for f in os.listdir(WK):
+    if f not in keep: shutil.move(os.path.join(WK, f), os.path.join(arch, f))
+print('built', len(ids), 'pages', sorted(keep))

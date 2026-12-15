@@ -116,6 +116,31 @@
       "source": "/work/logoideas/",
       "destination": "/work/logoideas",
       "permanent": false
+    },
+    {
+      "source": "/cv/work-:id",
+      "destination": "/work/:id",
+      "permanent": true
+    },
+    {
+      "source": "/cv/portfolio",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/cv/contact",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/cv/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/old/:path*",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
