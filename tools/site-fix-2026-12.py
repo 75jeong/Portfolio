@@ -94,8 +94,8 @@ ids = re.findall(r'<article class="case[^"]*" id="([^"]+)"', rd('src/cases.html'
 u = lambda loc, img=None: ('  <url>\n    <loc>https://www.aftworks.com%s</loc>\n    <lastmod>%s</lastmod>\n' % (loc, TODAY)
                            + ('    <image:image><image:loc>https://www.aftworks.com%s</image:loc></image:image>\n' % img if img else '') + '  </url>\n')
 sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
-      + u('/', '/assets/og-2026b.jpg') + u('/projects') + u('/jeongjinho-cv')
-      + ''.join(u('/work/' + i, '/assets/og/work-%s.jpg' % i) for i in ids) + '</urlset>\n')
+      + u('/', '/assets/og-2026c.jpg') + u('/projects') + u('/jeongjinho-cv')
+      + ''.join(u('/work/' + i, '/assets/og/work-%s.v2.jpg' % i) for i in ids) + '</urlset>\n')
 wr('sitemap.xml', sm)
 
 # ---------- llms.txt ----------

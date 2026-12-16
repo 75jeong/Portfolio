@@ -121,7 +121,7 @@ for k, m in enumerate(arts):
     ke = re.search(r'<p class="kicker en">(.*?)</p>', art, re.S); desc = H.unescape(re.sub(r'<[^>]+>', '', ke.group(1))).strip() if ke else ''
     yr = re.search(r'<span class="no">(\d{4})', art)
     ldj = {"@context": "https://schema.org", "@type": "CreativeWork", "name": name, "description": desc,
-           "url": "https://www.aftworks.com/work/" + id, "image": "https://www.aftworks.com/assets/og/work-%s.jpg" % id,
+           "url": "https://www.aftworks.com/work/" + id, "image": "https://www.aftworks.com/assets/og/work-%s.v2.jpg" % id,
            "inLanguage": ["ja", "en", "ko"], "isPartOf": {"@id": "https://www.aftworks.com/#website"},
            "creator": {"@type": "Person", "@id": "https://www.aftworks.com/#person", "name": "Jeong Jinho", "url": "https://www.aftworks.com/"}}
     if yr: ldj["dateCreated"] = yr.group(1)
@@ -137,6 +137,7 @@ for k, m in enumerate(arts):
     q = re.search(r'<p class="sl-q">.*?<span class="en">(.*?)</span>', art, re.S)
     if q: ldj["abstract"] = H.unescape(re.sub(r'<[^>]+>', '', q.group(1))).strip()
     ldtag = '<script type="application/ld+json">%s</script>\n' % json.dumps(ldj, ensure_ascii=False)
+    meta = re.sub(r'og/work-([a-z]+)\.jpg', r'og/work-\1.v2.jpg', meta)  # 2026-12 OGP 갱신
     cm = re.search(r'--cbg:(#[0-9A-Fa-f]{3,8})', art); cbg = cm.group(1) if cm else '#0B0C0F'
     enter = ('<script>(function(){document.documentElement.style.setProperty("--wk-cbg","%s");try{if(sessionStorage.getItem("aw-expand")==="%s"){sessionStorage.removeItem("aw-expand");document.documentElement.classList.add("wk-enter")}}catch(e){}})()</script>\n' % (cbg, id))
     page = ('<!doctype html>\n' + html_open + '\n<head>\n' + enter + '<!--wk-meta-->' + meta.strip() + '<!--/wk-meta-->\n' + ldtag + head + css + '\n</head>\n'
