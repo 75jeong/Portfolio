@@ -11,6 +11,7 @@
 
 ## Case studies
 - All projects: https://www.aftworks.com/projects
+- Full text of every case (problem, decisions and reasons, results): https://www.aftworks.com/llms-full.txt
 - [RLWRLD](https://www.aftworks.com/work/rlwrld): Brand identity built from a pixel grid for a robotics foundation-model company (2025, BX and web)
 - [YOKI](https://www.aftworks.com/work/yoki): Experience service for active seniors: brand, mobile web and admin, designed solo (2025, halted for the client's reasons)
 - [PIKABON](https://www.aftworks.com/work/pikabon): Brand renewal for a concert light stick brand: concept, logotype studies and guidelines (2024, adopted and in use)
@@ -31,6 +32,7 @@
 - [AEON.com](https://www.aftworks.com/work/aeon): Corporate site for AEON.com Co., Ltd. on desktop and smartphone, designed solo (2016, launched)
 - [Cookpad 料理動画](https://www.aftworks.com/work/cookpadvideo): Cooking video service of Cookpad: lead design of the PC and smartphone layouts and the design guide (2014)
 - [Cookpad 産地直送便](https://www.aftworks.com/work/cookpad): Renewal of a farm-direct grocery e-commerce flow (2014–2015)
+- [Logo ideas](https://www.aftworks.com/work/logoideas): Four logo ideas I kept as personal work (Personal)
 
 ## Elsewhere
 - LinkedIn: https://www.linkedin.com/in/jeong75/

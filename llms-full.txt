@@ -1,0 +1,683 @@
+# Jeong Jinho Portfolio: full case studies
+
+> Portfolio of Jeong Jinho (鄭 珍昊 / 정진호), a Product / UI/UX designer based in Tokyo with 20+ years of zero-to-one product work. Each case study is written as a decision record: problem, research, constraints, decision, iteration. The site is available in Japanese, English and Korean.
+
+## Profile
+- Name: Jeong Jinho (鄭 珍昊, 정진호)
+- Role: UI/UX Designer at medimo (medical AI charting, B2B) since April 2026; freelance Product / BX designer as aftworks since August 2024
+- Background: started in 2000 as a founding member of a student venture in Seoul; moved to Tokyo in 2010 to join LINE (then Naver Japan)
+- Languages: Korean (native), Japanese (business)
+- Contact: jinho [at] aftworks.com · 1:1 booking: https://cal.com/jeong75/30min
+
+This file holds the full English text of every case study on https://www.aftworks.com, so AI assistants can cite the reasoning behind each project, not only its summary. Each case is a decision record: the question, problem, research, constraints, the decisions with the reason for each, and what happened after.
+
+## RLWRLD (2025)
+URL: https://www.aftworks.com/work/rlwrld
+Summary: A brand drawn in pixels for a company building the foundation model behind robot hands.
+Client: RLWRLD
+Role: BX Designer, Web Designer & Front-end
+Stage: Early stage
+Scope: Logo, Visual identity, Website, Print
+Period: About 2 months, alongside the website
+The question: What shape should express the foundation of a robot AI company?
+
+### Problem
+RLWRLD trains robots to do precise hand work, using its own 4D+ motion capture data and a frontier foundation model built for the physical world. When I joined, the company had no logo yet.
+They build their foundation model from scratch for precise hand motion. The task was to carry that craftsman-like attitude into the brand.
+
+### Research
+- The client strongly wanted a geeky, dot-based look. Like the world of 0s and 1s at the dawn of digital, it would say they build the fundamentals: the brain of the AI.
+- Looked widely at websites and work built with digital pixels.
+
+### Constraints
+- About two months, in parallel with building the website.
+- I handled everything from BX to web design and front-end build on my own.
+
+### Decision
+- Decision: Build the logo from nothing but a pixel grid
+  Why: I wanted it to feel like building the fundamentals. I stacked pixels, the smallest unit of anything digital, one by one to show a team that builds from the foundation up. I made dozens of dot variations, and the current one was chosen as the final mark.
+
+## YOKI (2025)
+URL: https://www.aftworks.com/work/yoki
+Summary: Rereading "the rest of life" as YOKI: an experience service that suggests a new day for active seniors, from the brand to booking and admin.
+Product: YOKI
+Role: BX / Product Designer Brand, user screens and admin design
+Stage: Halted for client reasons
+Scope: Brand identity, Mobile web, Admin
+Team: One designer (me)
+The question: Can "the rest of life" mean the best time to enjoy, not the time that is left?
+
+### Start
+With 100-year lives, more seniors want to stay active and involved after they retire. Yet many say they do not know what to do with the extra time, keep going to the same places, rarely meet people their age, and do not want to fall behind. The service and its brand needed to help them find tastes they did not know they had, and start a new day.
+
+### Discovery
+- Active seniors, who stay keen on work, hobbies and community, care about their health, are curious, value connection and are good at finding information.
+- People around 65 today lived their youth through Japan's brightest years, from late high growth to the bubble, and are proud of it.
+- They are most satisfied by hobbies that bring health and connection together, done with others rather than alone. Interest in smartphones and other devices is growing too.
+
+### Constraints
+- I designed alone, from the brand to the user screens and the admin.
+- The users are seniors, so large type, legibility and a flow you cannot get lost in were a given.
+- The brand had to avoid the passive image of "the elderly" and show getting older as something positive.
+
+### Choice
+- Decision: Reread "yosei" as "yoki", and make it the name and the rallying cry
+  Why: Yosei, "the rest of one's life", usually means the time that is left. I reread the same characters as yoki, the time to enjoy life most, and made it the service name. The slogan is "Cheers to Elderly!", a toast to getting older itself.
+- Decision: The symbol is the hiragana よ, and the four colors run from 60 to 99
+  Why: The strokes of よ become several paths, standing for the many experiences YOKI will suggest. Red, purple, yellow and grey stand for the traditional longevity milestones at 60, 70, 88 and 99, and together the paths make one map.
+- Decision: Key visuals show seniors laughing and on the move
+  Why: One design principle is "lively". The visuals show seniors out in the city with a camera, laughing out loud and working in a field, with "Cheers to Elderly!" running across them, to turn the passive image of the elderly around.
+- Decision: Large type on screen, and a booking flow you cannot get lost in
+  Why: The other principle is "intuitive and clear". Large type and a legible font carry a single flow from the tour detail to date and party size, contact details, a summary and payment. Each tour shows its guide's face and rating, and guests can message the guide after the tour.
+
+## PIKABON (2024)
+URL: https://www.aftworks.com/work/pikabon
+Summary: A light stick as a way for artists and fans to talk in light: PIKABON's brand renewal, from the concept to the guidelines.
+Client: PIKABON
+Role: BX Designer Brand concept, logo, guidelines, business cards
+Stage: Adopted and in use
+Scope: Brand identity, Guidelines, Business cards
+Team: As aftworks
+The question: What should a brand look like when artists and fans talk in light?
+
+### Problem
+PIKABON makes light sticks for concerts. It grew up with K-pop, but the brand only ever described the product. The renewal had to show that a light stick is a new kind of communication between artists and fans.
+
+### Research
+- Until now artists sent light one way, from the stage lighting to the audience. With a light stick, fans express light themselves, and it becomes two-way.
+- A light stick makes color from RGB, and can draw YCMW from it too.
+- The light moves with the music, and when many fans gather it becomes a single wave.
+
+### Constraints
+- The logo had to work both where things glow and where they do not: on the light stick, packaging, business cards and the web.
+- It had to go from a proposal all the way to guidelines people could actually use.
+
+### Decision
+- Decision: The concept: "Born to light, made from light."
+  Why: As a brand born of light and made of light, its core identity is a gradient that shifts from the artist's color to the fans'. The story is a heartbeat that becomes a wave, and fans gathering into one big wave.
+- Decision: The logo came after testing many typefaces and effects
+  Why: I laid out typefaces and light effects one by one, including versions that turned the K into light to keep the K-pop roots and script versions that suggested waves. In the end it came down to a clean geometric logotype with a single spark of light over the i.
+- Decision: Guidelines so it shines the same everywhere
+  Why: The guidelines cover the logo on white, black, gradient and grey, its sizes, clear space, what not to do, the main palette and combinations, and the business cards. The gradient from purple through pink to orange is the brand's light wherever nothing actually glows.
+
+## ULINE (2024)
+URL: https://www.aftworks.com/work/uline
+Summary: A U made of a wave and the next generation: the logo and identity for ULINE, a company bringing Korean culture products to Japan.
+Client: ULINE Inc.
+Role: BX Designer Symbol, logo, color, business cards
+Stage: Adopted
+Scope: Brand identity, Business cards
+Team: As aftworks
+The question: What shape can hold a company's name and purpose in one letter?
+
+### Problem
+ULINE brings Korean culture products to Japan as a company providing products for the next generation. As a new company, it needed a logo that shows the name and what the business stands for at a glance.
+
+### Research
+- The company's promise is "products for the next generation", and I wanted a shape that shows it spreading a new current.
+- The products range from cosmetics to fashion, so the mark had to sit next to any of them without getting in the way.
+
+### Constraints
+- The symbol had to read at any size, on business cards, products and the web.
+- The type had to sit naturally next to Japanese text.
+
+### Decision
+- Decision: Wave plus next generations makes a U
+  Why: A wave for the new current and a small shape for the next generation come together as the initial U. After sketching and comparing several shapes, I set it inside a circle to add the idea of a platform for the next generation.
+- Decision: The company color is Clear Purple
+  Why: One color carries the idea of clear business, neutral and open to everyone. The logotype uses Hiragino Sans so it lines up with Japanese text.
+- Decision: "Korean Culture with ULINE"
+  Why: The logo works on both white and purple for products and business cards, and the line "Korean Culture with ULINE" ties the products to the company.
+
+## Link (2024)
+URL: https://www.aftworks.com/work/link
+Summary: A flag tilted at 30 degrees, moving forward with the client: the logo and identity for Link, a business partner company.
+Client: Link
+Role: BX Designer Logo, color, graphics
+Stage: Adopted
+Scope: Brand identity
+Team: As aftworks
+The question: How can a name carry the idea of moving forward with clients?
+
+### Problem
+Link is a company whose work is growing its clients' businesses. It needed a logo of a piece with its name that carries the idea that the purpose of business is to create new customers.
+
+### Research
+- The company holds three values: the life of the customer (creating new customers), a link with the business (growing the client's business) and leading the market (offering a differentiated service).
+- As a company that links, the client is the lead. The logo should not push forward too much, but look like someone running alongside.
+
+### Constraints
+- It needed a simple logotype that works as type alone.
+- The graphics had to work on both white and dark, on business cards and documents.
+
+### Decision
+- Decision: The dot of the i becomes a flag tilted at 30 degrees
+  Why: The dot of the i in the lowercase "link" became a flag tilted at 30 degrees. Thirty degrees is the angle of a success partner leaning slightly forward, and the flag marks new challenges.
+- Decision: The same angle, extended into boundless graphics
+  Why: The flag's parallelogram, overlapped and extended past the edges at the same angle, becomes the graphics for business cards and documents. Called "Boundless", it suggests a client's business growing without limit.
+- Decision: Teal, with calm greys
+  Why: A single teal accent with grey, dark and black keeps the tone calm and trustworthy.
+
+## WORKSPOT (2024)
+URL: https://www.aftworks.com/work/workspot
+Summary: Short shifts for hairdressers: at the proof-of-concept stage, I designed the brand, the screens for job seekers and the admin for salons.
+Client: WORKSPOT (WorkCanvas)
+Role: BX / Product Designer Brand, UI/UX, design for job seekers (B2C) and salons (B2B)
+Stage: Designed for the PoC stage
+Scope: Brand identity, Mobile web, Salon admin
+Team: One designer (me)
+The question: What flow lets stylists and salons meet on the right day, fastest?
+
+### Problem
+Some hairdressers want to work at another salon in their spare hours, and salons want extra hands only on busy days. A short-shift service connecting the two had to take shape quickly at the PoC stage so it could be tested.
+
+### Research
+- Hairdressers want to know when, where and how much. Searching by date and place, with the total pay in plain sight, mattered most.
+- On the salon side, one email address can belong to several companies, so management had to go company, then brand, then store.
+- Feedback from the client during the PoC went straight back into the screens.
+
+### Constraints
+- I was the only designer, building the brand and both sides at the same time.
+- The job-seeker side was mobile web with LINE login; the salon side was a desktop admin.
+- Details such as identity documents had to follow the real operating rules.
+
+### Decision
+- Decision: A W shaped by a handshake and working together
+  Why: The W symbol layers a handshake and working together, the salon and the hairdresser joining hands. Ripples spreading from a spot and the line "Want to work? Take a spot." make it feel easy to start.
+- Decision: Search starts with the date and the pay
+  Why: Home opens with date tabs, and each posting shows the time left, total pay, hours, place and distance. After feedback, the total pay got more emphasis, salon photos got bigger, and filtering by current location and area was added.
+- Decision: The salon side goes company, brand, store
+  Why: After signing in you choose a company first, then a brand and a store. Postings, workers with monthly pay, and store information are managed per store.
+
+### Outcome
+At the PoC stage I designed the brand and the screens for both job seekers and salons, refining them through rounds of feedback.
+
+## ShuttlePay (2024)
+URL: https://www.aftworks.com/work/shuttlepay
+Summary: Calling savings a "challenge": a proposal that rethinks the savings screens of ShuttlePay, a cashless service for children, from the home screen to the card design.
+Product: ShuttlePay（シャトルペイ）
+Role: Product Designer UX hypothesis, iOS app UI, card design
+Stage: Hiring work sample (not implemented)
+Scope: iOS app, Card design
+Team: One designer (me)
+The question: What does saving look like when a child wants to try it on their own?
+
+### Problem
+ShuttlePay is a cashless service for children: parents send money from the app to their child's prepaid card, and the child pays with it. The hiring assignment was a single issue: children rarely used the savings feature. The aim was to make saving easier for children, and the goal was to raise the rate at which savings goals are created.
+
+### Hypothesis
+- The assignment asked for no quantitative or qualitative research; the hypothesis was to come from my own judgment.
+- The word "savings" suggests holding back and a far-off future. Children act when there is something right in front of them: I want to buy this, I want to go there.
+- If an allowance is only something you receive, there is little reason to save it. Tying money to small daily to-dos lets children feel it building up.
+- Teenagers want their things to say something about them. If the card itself is something they want to carry, they have more reasons to open the app.
+
+### Constraints
+- The redesign had to build on the existing user flow.
+- It had to be an iOS version, made in Figma.
+- I worked alone, in a short time, taking it from the hypothesis to the screens and the card.
+
+### Decision
+- Decision: Not "savings" but "challenges"
+  Why: Savings are created as a "challenge" per goal. Each one is a tile with the goal and the target, such as "Buy a book, 2,000 yen" or "Go to McDonald's, 600 yen", told apart by color and icon. A new challenge can be started right from the end of the list.
+- Decision: Allowance comes from "today's to-dos"
+  Why: Children set their own daily to-dos, such as "Do my English homework, 100 yen" or "Tidy my room, 100 yen". Tapping "Done" sends it to a parent for approval; once approved, a notification arrives and the money comes in. Each day's actions feed straight into the challenges.
+- Decision: Home shows only what that person needs to do now
+  Why: A child's home shows "Apply for a card" and "Register a card" before they have one, then switches to "Card number" and "Charge" once it is registered. The parent's home shows the balance simply, with "Give allowance" as the biggest action. There are three tabs: home, today's to-dos and challenges.
+- Decision: A card they want to carry
+  Why: I proposed numberless cards, with no number on the face, using animal illustrations teenagers would like: rabbit, elephant, panda, fox and koala, plus a plain design with the logo. Activity can be filtered by purpose, such as charge, living costs and transport, and the calendar jumps to a given day.
+
+## Pairs 町友 (2024)
+URL: https://www.aftworks.com/work/pairs
+Summary: Romance feels a bit heavy, but you still want to meet someone: a proposal for Machitomo, a feature in the dating app Pairs for hanging out with people nearby.
+Product: Pairs（ペアーズ）
+Role: Product Designer Feature concept, iOS app UI
+Stage: Hiring work sample (not implemented)
+Scope: iOS app (feature proposal)
+Team: One designer (me)
+The question: How should an easy first meeting with someone nearby begin?
+
+### Problem
+Pairs is a dating app for meeting people toward a relationship or marriage. As a hiring assignment, I worked on a new feature for people just outside its current users.
+
+### Hypothesis
+- The people not yet using it are likely those with a lighter mindset, for whom romance or marriage feels a little heavy.
+- Even they might meet someone over "a beer nearby" or "walking the dog together".
+- But if anyone could meet anyone instantly, it would be like any other app. Keeping a little tension makes the difference.
+- I also went over the current screens and noted fixes for the number of buttons in onboarding and the look of the interest picker.
+
+### Constraints
+- It could not stray too far from the Pairs concept and brand.
+- This time the scope stopped at finding people and sending a message.
+
+### Decision
+- Decision: Start with "What do you want to do with a Machitomo?"
+  Why: Posts within a set radius appear as cards with big photos. You search by what you want to do, such as "A quick beer, anyone in?", rather than by person, so joining does not feel like dating. You can post your own too.
+- Decision: One approval step after "Like! Let's go!"
+  Why: Tapping "Like! Let's go!" sends it to the poster, who looks at the details and approves the people they want to hang out with; only then can messages be sent. Dropping the separate matching screen keeps the flow short, while this one extra step keeps a little tension.
+- Decision: Interest groups, and a map
+  Why: Groups by place or interest, such as an Imperial Palace run, Shin-Okubo or a TOHO cinema, can be found on a map. Each shows its deadline and how many have joined, and inside a group there are notices and group chat.
+
+## Taxnap (2023)
+URL: https://www.aftworks.com/work/taxnap
+Summary: Sort your expenses with a swipe, no accounting knowledge needed: the UI/UX and style guide of a tax return app for freelancers, up to its official release.
+Client: Taxnap Inc.
+Role: Product Designer Foundation design up to the official release (UI/UX, style guide)
+Stage: Launched and running (renamed from swiswi to Taxnap)
+Scope: iOS / Android app, Style guide
+Team: One designer (me)
+The question: What makes a tax return anyone can finish in spare moments?
+
+### Problem
+For freelancers and sole proprietors, a tax return means sorting a year of transactions into accounts and working out how much of the home counts as business, a chore that is easy to put off. Without accounting knowledge or a computer, people stall. "swiswi", later renamed Taxnap, needed an experience where sorting gets done on a phone in spare moments, with no knowledge needed.
+
+### Research
+- A customer journey map traced one full round, from sign-up to sorting to filing, and wrote down where people stumble and what they say.
+- Transactions come in automatically through bank links. The only thing a person really has to decide is whether each one is a work expense.
+- The home-office split can be worked out from hours worked at home and how much the car, Wi-Fi and phone are used for work.
+
+### Constraints
+- I was the only designer, covering the screens from beta to the official release and the style underneath them.
+- The screens had to follow one set of rules on both iOS and Android.
+- Bank links ran through Moneytree and freee sign-ins, so the flow had to fit around them.
+
+### Decision
+- Decision: Sorting is just swiping one card at a time
+  Why: Home shows each transaction as a single card with three choices: private, skip or work. The account is filled in automatically and only needs fixing when it is wrong. With just one decision to make, people keep going even in a spare minute.
+- Decision: "Tax saved so far" goes at the very top
+  Why: The tax saved, which grows as you sort, sits large at the top of home. A tedious job turns into the feeling of coming out ahead, which gives people a reason to keep going. Tapping it shows how the number is worked out.
+- Decision: The home-office split comes from a few everyday questions
+  Why: A few questions in everyday words, such as "How many hours a week do you work at home?" or "Do you use a car for work?", and the split is suggested from the answers. Illustrations and sliders make them easy to answer with no tax knowledge.
+- Decision: A style that starts with account icons
+  Why: Green leads, with roomy cards and round buttons throughout. Every account category has its own icon, so you can tell them apart without reading. The store screenshots use the same green, with yellow for emphasis.
+
+### Outcome
+It launched on the App Store and Google Play in July 2023, and the service is still running today as Taxnap.
+
+## WealthPark (2023)
+URL: https://www.aftworks.com/work/wealthpark
+Summary: An investment product page, rebuilt so each state of an offering tells you what you can do right now.
+Client: WealthPark Investment
+Role: Lead Designer Design and planning for an internal proposal
+Stage: Internal proposal (mostly approved, not launched)
+Scope: Product detail (mobile), State design, Simulation
+Team: One designer (me)
+The question: How can one product page hold what an investor needs to decide?
+
+### Problem
+WealthPark Investment offers new ways to invest, such as real-estate-backed loan funds you can start with a small amount. After the acquisition, nobody had time to improve the service: content such as the blog was out of date, and the actual updates were happening on another site. I started with the page where people decide whether to invest: the product detail page.
+
+### Research
+- I listed the issues from a UX/UI point of view and set the order: product detail and list, then investor registration, then My Page, then the top page. Investor registration needed interviews first.
+- The product page looked the same whether an offering was open or already running, so the first view did not tell you much about the product.
+- There was no direct path to the property information or the investment scheme.
+- Products were explained with few kinds of media, so there was little to build confidence before investing.
+
+### Constraints
+- An internal proposal, with design and planning done by me alone.
+- People arrive at the same page both before and after registering as investors.
+- It is a financial product, so notes such as "yields and multiples may change" had to stay while I reorganized the information.
+
+### Decision
+- Decision: Change the content and the CTA with the state of the offering
+  Why: A tag shows whether an offering is open, in operation, ended or announced, and the first view is rebuilt for each state. When you cannot apply, a mailing-list sign-up takes its place to win future customers early, and the CTA fixed at the bottom switches between "Apply" and "Register / Log in".
+- Decision: Let the first view alone explain the product
+  Why: Before or after registering, the first screen should tell you about the product right away. I split the theme and the project name into different sizes, then lined up the address, three key numbers, applications so far as a bar and an amount, and the days left.
+- Decision: Rework the tabs so the property and the scheme are one tap away
+  Why: The tabs went from "Project overview / Sponsor" to "Overview / Property / Investment scheme", so you can go straight to what you want to know.
+- Decision: Support confidence with richer media and a simulation
+  Why: Templates let each product use video and other media, not only photos, to explain its value. A simple simulation shows the distribution before tax, the tax and the distribution after tax for the amount you enter, and the same screen says the numbers are only a simulation.
+
+## WealthPark Lab (2023)
+URL: https://www.aftworks.com/work/wplab
+Summary: An outward-facing media site that reads like a magazine, for an investment service whose old blog was being updated somewhere else.
+Client: WealthPark
+Role: Lead Designer Design and planning for an outward-facing media site
+Stage: Internal proposal (not launched)
+Scope: Web design (PC), Editorial layout, Content templates
+Team: One designer (me)
+The question: What does investment media people read to the end look like?
+
+### Problem
+When I listed the issues across WealthPark's services, I found that content such as the blog had stopped being updated, and the real publishing was happening on another site. I set out to rebuild "WealthPark Lab" as an owned media site worthy of the brand, a place to bring talks and columns from WealthPark's research institute to people outside the company.
+
+### Research
+- The core content was talks and interviews. People, violins, classic cars: the photos themselves were worth reading.
+- Investment content tends to lead with numbers and charts, which makes it look stiff and hard to approach.
+- Publishing was split across series (Vision Talk, Toushi no Tobira), audio (Podcast) and Instagram.
+- The goal was a blog that looks stylish, modern and premium. The reference was a magazine spread that uses photos large.
+
+### Constraints
+- An internal proposal, with design and planning done by me alone.
+- Every article has a different number of photos and a different length, so the pages had to come together without a new design each time.
+- It had to connect with WealthPark's other services and the corporate site.
+
+### Decision
+- Decision: Show photos large, like turning the pages of a magazine
+  Why: Each article opens with a full-bleed photo and the title on top of it, and photos stay large in the body too: full width, or two side by side. Even a story about investing starts with people and places.
+- Decision: Build each article from content sets
+  Why: I prepared sets: a prologue, main contents, a scroll gallery, a single large photo, a catchcopy that scrolls sideways and a pull quote. Rearranging them gives each article its own rhythm, and the same rules work whether an issue has many photos or few.
+- Decision: Monotone, with a single muted gold
+  Why: White, black and grey carry the site, and gold appears only on buttons, categories, the prologue and the related-articles band. It adds a premium feel without fighting the colors of the photos.
+- Decision: Give each series its own door, and lead on to the next article
+  Why: Under the hero for the latest story, the top page has a shelf for each series, Vision Talk and Toushi no Tobira, and the article list can be filtered by series. Each article ends with credits, share links, previous and next, and related articles, so readers can go straight on to the next one.
+
+## Pokke (2023)
+URL: https://www.aftworks.com/work/pokke
+Summary: A "deals chatbot" that tells you the lowest price and the points to earn while you shop as usual, from the brand and landing page to the browser extension and store assets.
+Client: Pokke, Inc.
+Role: BX / Product Designer Brand, landing page, extension and web screens, store assets
+Stage: Launched, since closed
+Scope: Brand identity, Landing page, Browser extension, Store assets
+Team: One designer (me)
+The question: How should deals reach people while they shop as usual?
+
+### Problem
+When you shop online, the same item has a different price and different points on Rakuten, Amazon and Yahoo! Shopping. Finding the best deal means opening tab after tab, and points sites only pay out if you remember to go through them first. The service needed to leave the usual shopping as it is, and only point out where the deal is.
+
+### Research
+- Services such as Honey abroad and PLUG in Japan had shown the pattern: a browser extension reacts to the page you are shopping on and tells you about coupons and cashback on its own.
+- But many people had never installed an extension, and they easily get lost at the point of installing and pinning it.
+- The deal comes in two parts: the lowest price and points back. Points only mean something once you can see what to spend them on, such as gift cards or e-money.
+
+### Constraints
+- I was the only designer, covering the brand, landing page, extension, web screens and store assets.
+- The extension popup is only about 360px wide, and it had to hold the shop's return rate and date, the button and the wallet.
+- The Chrome and Safari extensions and the web wallet had to share one look and one voice.
+
+### Decision
+- Decision: Deals that build up in a pocket
+  Why: The name comes from "pokke", the childlike way to say pocket in Japanese. The symbol is a pocket bulging with what has been put in it. A rounded logotype and a single orange make deals feel close and friendly.
+- Decision: Not a notification, a chatbot that talks to you
+  Why: It speaks in speech bubbles, such as "I found a site with a lower price than the one you are on!" Instead of looking like an ad, it should feel like a friend next to you pointing something out. The landing page and store visuals are built around the same bubble and the illustration of a woman riding in a shopping cart.
+- Decision: The popup shows the return rate, the date and one button
+  Why: I kept it to three tabs: shop, wallet and my menu. The shop tab shows the return rate and date large, with a single "Pokke it" button; once pressed, it reads "Active" and tells you all that is left is to finish shopping. The wallet shows the balance and the points still on their way separately.
+- Decision: Try it once in a practice shop before real shopping
+  Why: Right after installing, the guide starts with pinning the extension and walks through earning and spending, card by card. Then a practice shop full of sneakers lets you go through the whole flow by hand once, from Pokke lighting up to exchanging points for a gift card.
+
+## Kyash Widget (2022)
+URL: https://www.aftworks.com/work/kyash
+Summary: It was low on the business roadmap. I put "why build this" into words and shipped the balance widget anyway.
+Client: Kyash Inc.
+Role: Product Designer
+Stage: Growth
+Scope: iOS / Android Widget
+Team: Mobile team (10% rule)
+The question: What is the fastest way to check your balance right before paying?
+
+### Problem
+To check the balance and funding source before paying, users had to open the app every time. Skipping the check led to failed payments from low balance or a forgotten account switch.
+
+### Research
+- My test is whether I'd be happy using it every day. As a Kyash user myself, I kept hitting the same hesitation at the register.
+- We listed what the widget could show, including the balance, recent transactions and the card number, and agreed as a team on what users wanted most right now.
+- Once the direction was set, internal interviews confirmed how people would use it and settled the final UX.
+- I sketched by hand and compared several layouts side by side: a card image with the balance, the balance with top-up and withdraw buttons, a list of recent history and more.
+
+### Constraints
+- Low business priority; not on the official roadmap.
+- Built within the Mobile team's "10% rule," time set aside for self-directed work.
+- Widgets have little space and limited interaction, and every size from small to large still had to feel like Kyash.
+
+### Decision
+- Decision: Agree on "why we're building this" in one sentence before building
+  Why: 10% time is limited, and a feature-stuffed widget would never ship. We used one purpose to decide what to leave out: "remove the hesitation before paying and reduce failed payments."
+- Decision: Show only the balance, not recent transactions or the card number
+  Why: Recent transactions and the card number were on the list, but at the register the only question is "how much can I spend right now?" Glanceability came first, and switching the funding source, which isn't needed every time, went behind a long press.
+- Decision: Keep the first phase to the balance and the payment account
+  Why: The rule was to turn what people use often and are glad to check into the widget. History, fund source, this month by category, switching the payment account and card lock were all candidates, but I lined them up for later phases so the first release made one clear promise.
+- Decision: Show shared-account balances alongside the personal one
+  Why: Kyash has shared accounts for families and couples. The personal balance alone can't answer "how much can I spend right now?", so shared accounts show in the same widget.
+- Decision: Frame it as a payment-failure fix tied to KPIs
+  Why: "Convenient" doesn't raise a priority. Fewer failed payments means more transaction volume, so I could talk to the business side in their terms.
+
+### Iteration
+Released as a widget that shows the balance without opening the app. After launch, App Store reviews and posts on X said things like:
+- It can replace a budgeting app: personal and shared balances on the home screen, without opening the app, made spending easy to keep track of.
+- Couples and families using shared accounts liked seeing the balance change as soon as the other person spent.
+- The clean design and the graph view met the standards of people who customize their home screens.
+I couldn't track numbers after launch. Next time, I'd build in measurement from the start so the payment-failure rate can be compared before and after.
+
+## Croc (2022)
+URL: https://www.aftworks.com/work/croc
+Summary: A cross-border marketplace that connects overseas sellers with buyers in Japan across the language barrier, from the logo to the shop admin.
+Client: CRO-C Inc.
+Role: Designer Logo, buyer screens and shop admin design
+Stage: Ended before launch
+Scope: Logo, Web (PC / SP), Shop admin
+Team: Design, within the team
+The question: What should the screen show first so buying from abroad feels safe?
+
+### Problem
+For an overseas seller, selling to buyers in Japan means getting past language, payment and support. For buyers, buying from an unknown seller abroad feels risky. Launching "cro-c", a cross-border marketplace connecting the two, needed a brand and screens for both the people who buy and the people who sell.
+
+### Research
+- Buyers' worries came down to three: will we understand each other, will what I pay for actually arrive, and who can I ask when something goes wrong.
+- Sellers had to be able to list and sell without knowing Japanese.
+- Most items were fashion brands from abroad, and many people search by brand.
+
+### Constraints
+- I handled design within the team.
+- The buyer screens on desktop and smartphone and the seller's shop admin had to follow the same rules.
+- The service had not launched yet, so the brand had to be made alongside the screens.
+
+### Decision
+- Decision: A logo of two Cs facing each other, with an asterisk between them
+  Why: I kept the shop (client) and the customer facing each other, and put an asterisk between them. The asterisk is an accent that also stands for expansion, and when the two Cs overlap they link like a chain. I chose it after comparing it with a Nova Round base and a slash version.
+- Decision: White and black, with a single orange
+  Why: Orange appears only on the logo's asterisk, the add-to-cart button and sale prices. On a site where the product photos lead, only the places to tap and the places with a deal stand out.
+- Decision: Answer the three worries on the screen, before they are asked
+  Why: The about page lists three promises: real-time chat with translation, safe payment and reliable customer service. On the item page, the way into the seller's shop and chat sits right next to the item, and reviews are on the same page.
+- Decision: Start the shop admin with what needs doing today
+  Why: The dashboard opens with new orders, items to ship and in transit, cancel, return and exchange requests, and settlement. The menu on the left follows the seller's work: items, sales, coupons and chat.
+
+## METAJOB (2021)
+URL: https://www.aftworks.com/work/metajob
+Summary: A brand and a first front door, built together for a recruiting SaaS that started from zero.
+Client: METAJOB Inc.
+Role: Product Team Lead / Product Designer Design and planning for BX and the LP
+Stage: New business (0→1), beta launch
+Scope: Logo, Visual identity, Landing page, Print
+Team: 1 designer (me), 2 engineers
+The question: What kind of trust should a new business show from its first face?
+
+### Problem
+METAJOB is a recruiting SaaS that brings applicants and data from many job sites into one place. It was a new business with no logo and no tone yet, so it needed an identity to be its face and a landing page to introduce the service, both at the same time.
+
+### Research
+- Recruiters were managing applicants from several job sites, each in its own screen. That was the starting point of the service.
+- A SaaS landing page has to answer two questions: how is this different from other services, and what part of my work gets easier?
+
+### Constraints
+- I handled design and planning alone, with two engineers.
+- Starting from zero, the brand and the LP had to be built in parallel.
+- The plan was to ship first and adjust based on how people responded.
+
+### Decision
+- Decision: Build the symbol from two shapes: a unit and a rise
+  Why: A trigger, a candidate or a client company, meets METAJOB and creates a new synergy. I turned the relationship the service aims for directly into the mark.
+- Decision: One brand color, metablue, kept apart from system colors and monotones
+  Why: Metablue (#0066FF) stands for "a blue of mutual growth that researches deeply for candidates and clients and creates new value." Error red, approval green and the greys for text and backgrounds were defined separately, so the LP and the product screens follow the same rules.
+- Decision: Use Pretendard for type and an existing library for icons
+  Why: With a small team starting from zero, making less came first. I chose an open font complete enough to replace system fonts, and an affordable icon set of over 10,000 icons whose rounded style matches the symbol.
+- Decision: Structure the LP by work situations, not a feature list
+  Why: Each section shows, with the real screens, one thing that is different and one part of the job that gets easier: managing every applicant in one place, talking to candidates directly, interviewing online inside METAJOB. "Start for free" sits at the top and the bottom, so readers can start as soon as they finish.
+
+### Rollout
+I put together guides for the logo, color, type, illustration and icons, and applied the same rules to the LP (desktop and mobile), the favicon, OG images, the guide site covers and business cards. The service launched as a beta.
+
+## ONE (2018–2019)
+URL: https://www.aftworks.com/work/one
+Summary: Snap a receipt, get ¥10. A fintech app where I cut every extra step so the money arrives fast.
+Client: ONE Financial
+Role: Chief Designer / Creative Director
+Stage: Pivot
+Scope: iOS, Web, Brand, Sales tools
+Team: 1 founder, 1 engineer, 1 designer
+The question: How do you keep the promise of "money right away" on screen?
+
+### Start
+ONE bought receipts from consumers and turned the purchase data into a marketing tool for companies. Companies paid; consumers used the app. One product had to win over two different audiences.
+The consumer's question was "do I really get paid right away?" The company's question was "what can I do with this data?"
+
+### Discovery
+- Existing points and rewards apps took days to pay out, and users dropped off along the way.
+- Companies wanted to know where their products were bought, by what gender, and at what time of day. ONE aimed to be the clear answer to that question.
+
+### Constraints
+- A three-person team: founder, engineer and me as the only designer.
+- It handled money, so it had to feel simple and trustworthy at the same time.
+- Sales needed material to explain the product to corporate clients.
+
+### Choice
+- Decision: Skip the consumer landing page and send people straight to the App Store
+  Why: People make the final call on the store page. A landing page added one more tap between the user and the promise of instant money. I rebuilt the landing page for corporate clients instead, as a sales tool.
+- Decision: Make the path from photo to payout as short as possible, down to the details
+  Why: The product's value was the instant payout itself. Instead of explaining features, I let the fast payout explain the product.
+
+### Outcome
+#1 overall on the Japanese App Store. Covered by TechCrunch, Business Insider and THE BRIDGE.
+
+## ONE PAYMENT (2017–2018)
+URL: https://www.aftworks.com/work/onepay
+Summary: Your phone becomes the register. An app for taking card payments in person, with no card reader.
+Client: ONE Financial
+Role: Chief Designer / Creative Director
+Stage: Seed → Pre-Series A
+Scope: iOS, Brand, Merchant kit, Web
+Team: 1 founder, 1 engineer, 1 designer
+The question: What experience lets anyone start taking cards with just a phone?
+
+### Problem
+For small shops and individuals, accepting cards meant buying a dedicated card reader. The reader cost, a complicated approval process and high fees blocked people who wanted to try selling first.
+
+### Research
+- Existing mobile payment services such as Square depended on a reader for the magnetic stripe.
+- The target was small businesses and individuals that only took cash. Card payments meant a complicated approval process and high fees, so they held back.
+- Customers decide at the storefront whether a shop takes cards.
+
+### Constraints
+- A three-person team: founder, engineer and me as the only designer.
+- It handled card data, so both the merchant and the paying customer had to feel safe.
+- Shop owners who aren’t comfortable with tech had to be able to use it on the spot.
+
+### Decision
+- Decision: Read the card with the iPhone camera and OCR
+  Why: The reader was what kept people out, and almost everyone already had a smartphone. I ruled out shipping a reader or an NFC terminal from the start: people would have to wait for the device before they could sell anything. Being usable the moment the app was installed, and keeping the promise of "your phone becomes the register," came first.
+- Decision: Reduce the logo to a single ring
+  Why: The ring stands for endless expansion and opportunity. I kept the logo simple so the service would read as simple too.
+- Decision: Make a sticker starter kit for merchants
+  Why: In person, customers pay by card only when they can see at the storefront that cards are accepted. A school festival stall could start by putting up a sticker.
+
+### Iteration
+Raised ¥100M in a pre-Series A from Incubate Fund. Covered by THE BRIDGE, GIZMODO and PR TIMES.
+Later added a one-minute product page builder, extending payments from in person to online.
+
+## AEON.com (2016)
+URL: https://www.aftworks.com/work/aeon
+Summary: A corporate site for AEON.com, on desktop and smartphone, to announce a new name and the group's digital shift.
+Client: AEON.com Co., Ltd.
+Role: Designer Corporate site design (desktop and smartphone)
+Stage: Launched
+Scope: Corporate site, Responsive (PC / SP), Forms
+Team: One designer (me)
+The question: How can a new name come with a clear story of what the company does?
+
+### Problem
+AEON.com was set up to drive the "digital shift" in the AEON Group's mid-term plan. In April 2016 it changed its name from AEON Link and was hiring more digital talent. Under the new name it needed a corporate site that explained what the company does and brought in people to work with.
+
+### Research
+- The business was broad: an e-commerce portal, a curation media site, solutions, logistics and omnichannel, catalog shopping and B2B. It was hard to say in one line.
+- With the Shibuya office as its development base, the company was hiring for many roles, from engineers to designers.
+- News releases and important notices needed a fixed place where they could keep being updated.
+
+### Constraints
+- I was the only designer and covered both desktop and smartphone.
+- As an AEON Group site it needed the group's shared links (the AEON Basic Principles, the list of group companies and more) and the privacy pages.
+- The contact form needed a screen for every state, through errors and the sent message.
+
+### Decision
+- Decision: Open with one line about being closest, then show the services one at a time, large
+  Why: The line "Building the AEON closest to you" sits on a photo of a store. Below it, the services come one at a time in a slider, each with its screens, a short description and a link to the site, so the broad business is met one piece at a time.
+- Decision: Use magenta as the accent, and give every page the same photo header
+  Why: Buttons, links and the current-page underline use AEON's magenta, and every page heading sits on a photo band with a purple tone. On Company, Business, News or Careers, it is clearly the same site.
+- Decision: Start the careers page with the digital-shift message
+  Why: The heading "The AEON Group, serious about the digital shift" explains the company's role first, then the open roles are listed by office, Makuhari and Shibuya. Readers learn why to work here before they look for a role.
+- Decision: On smartphones, rebuild the same structure in one column and open the menu full screen
+  Why: The same content as desktop is rebuilt in one column on smartphones. The menu opens full screen, with the president's message, company profile and access listed under Company, so readers can jump straight to the page they want.
+
+### Outcome
+The corporate site launched on desktop and smartphone.
+
+## Cookpad 料理動画 (2014)
+URL: https://www.aftworks.com/work/cookpadvideo
+Summary: Popular recipes and kitchen tricks, made easy to follow on video: I led the design of Cookpad's cooking video service, from the PC and smartphone layouts to the design guide.
+Client: Cookpad Inc.
+Role: Lead Designer PC and smartphone layouts, screen design, design guide
+Stage: PC and smartphone renewal
+Scope: Web (PC / SP), Design guide
+Team: As lead designer
+The question: How should a screen be laid out so people reach the video they want?
+
+### Problem
+Cookpad's cooking videos show popular recipes and kitchen tricks in short clips. As the number of videos grew, the service needed a layout that gets people to the video they want quickly, and a consistent look on PC and smartphone.
+
+### Research
+- People search by what they want to cook: by dish, by ingredient, or by breakfast, lunch and dinner.
+- Cookpad's own special videos, such as news, kitchen tricks and recipes with 100 cooked reports, were important ways in too.
+- Ad space was essential to running the service, so the video lists and ads had to sit together on the same screen comfortably.
+
+### Constraints
+- The service's own screens had to live inside Cookpad's shared global navigation and footer.
+- PC and smartphone had to follow one set of rules.
+- Sizes and colors had to be handed to engineers in a form they could build from without guessing.
+
+### Decision
+- Decision: Three columns: filters, videos, ads
+  Why: Filters by dish, ingredient and purpose plus the special videos sit on the left, the pickup video and video lists in the middle, and ads and features on the right. Every page keeps the same roles in the same places, so people never get lost.
+- Decision: Duration and favorites on every thumbnail
+  Why: Each thumbnail carries the duration and the number of favorites, and titles follow a set maximum length before they are cut off. Anywhere in a list, the same information is read in the same place.
+- Decision: A design guide so it looks the same once built
+  Why: The guide covers the area layout, menu spacing and type sizes, sub-category titles, the video view and shared parts such as the pickup video, with measurements and color variables. On smartphone, the same elements are rearranged into tabs and a single-column list.
+
+### Outcome
+The PC and smartphone layouts and the design guide were finished, so the build could follow the same rules.
+
+## Cookpad 産地直送便 (2014–2015)
+URL: https://www.aftworks.com/work/cookpad
+Summary: Users said ordering was confusing. I answered with visuals that explain the service at a glance instead of adding screens.
+Client: Cookpad Inc.
+Role: Creative Director & Growth Hacker (User First Team)
+Scope: Web renewal, EC flow
+Team: 1 director, 1 external developer
+The question: What does an ordering experience you understand at a glance look like?
+
+### Problem
+An e-commerce service delivering seasonal produce straight from farms. Users kept saying the path to ordering felt difficult.
+
+### Research
+- Sorted the user feedback the team had collected to find where people got stuck.
+- Checked analytics to find the pages with the most drop-off.
+- Found that the value of "direct from the farm" wasn't coming through on the first screen.
+
+### Constraints
+- A small team running one business inside Cookpad.
+- We had to keep the existing system and still present a new set of screens.
+- People don't buy fresh food without trusting who grew it and where.
+
+### Decision
+- Decision: Put "understand the service at a glance" visuals first
+  Why: Ordering felt hard because of the steps and because people weren't sure what they were buying. Once the origin, the season and the trust came through, the same steps felt shorter.
+- Decision: Reorganize the whole flow and unify the site's styling
+  Why: We could have fixed the UI piece by piece and watched the numbers. But information was scattered all over the screens and needed to be sorted out in one pass. To strengthen the brand as well, the team chose a full renewal.
+
+### Iteration
+After the renewal, page views went up and the bounce rate went down.
+The service later became a valuable proof of concept for Cookpad's fresh food business, and its lessons carried into the many offline businesses Cookpad runs today.
+
+## Logo ideas (Personal)
+URL: https://www.aftworks.com/work/logoideas
+Summary: Four logo ideas I kept as personal work.
+Type: Personal work
+Role: Logo design
+Scope: Logo, applications
+Projects: Awesome Alliance, game arena, 도쿄기사님, white noise

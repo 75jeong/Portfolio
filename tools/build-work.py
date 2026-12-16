@@ -125,6 +125,17 @@ for k, m in enumerate(arts):
            "inLanguage": ["ja", "en", "ko"], "isPartOf": {"@id": "https://www.aftworks.com/#website"},
            "creator": {"@type": "Person", "@id": "https://www.aftworks.com/#person", "name": "Jeong Jinho", "url": "https://www.aftworks.com/"}}
     if yr: ldj["dateCreated"] = yr.group(1)
+    # 사실 정보(클라이언트·역할·범위·단계)와 케이스의 질문을 구조화 데이터로
+    def en(v):
+        m2 = re.search(r'<span class="en">(.*?)</span>', v, re.S)
+        return H.unescape(re.sub(r'<[^>]+>', '', m2.group(1) if m2 else v)).strip()
+    facts = {k: en(v) for k, v in re.findall(r'<div class="fact"><dt>(.*?)</dt><dd>(.*?)</dd></div>', art, re.S)}
+    if facts.get('Client'): ldj["sourceOrganization"] = {"@type": "Organization", "name": facts['Client']}
+    if facts.get('Role'): ldj["creator"] = {"@type": "Role", "roleName": facts['Role'], "creator": ldj["creator"]}
+    if facts.get('Scope'): ldj["keywords"] = facts['Scope']
+    if facts.get('Stage'): ldj["creativeWorkStatus"] = facts['Stage']
+    q = re.search(r'<p class="sl-q">.*?<span class="en">(.*?)</span>', art, re.S)
+    if q: ldj["abstract"] = H.unescape(re.sub(r'<[^>]+>', '', q.group(1))).strip()
     ldtag = '<script type="application/ld+json">%s</script>\n' % json.dumps(ldj, ensure_ascii=False)
     cm = re.search(r'--cbg:(#[0-9A-Fa-f]{3,8})', art); cbg = cm.group(1) if cm else '#0B0C0F'
     enter = ('<script>(function(){document.documentElement.style.setProperty("--wk-cbg","%s");try{if(sessionStorage.getItem("aw-expand")==="%s"){sessionStorage.removeItem("aw-expand");document.documentElement.classList.add("wk-enter")}}catch(e){}})()</script>\n' % (cbg, id))
