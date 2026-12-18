@@ -9,31 +9,34 @@ html{--fx-pw:clamp(320px,28vw,460px)}
 .fx-ch{display:inline-block;will-change:transform}
 .fx-w{display:inline-block;white-space:nowrap}
 @media (min-width:768px){
-  html[data-aw] body.fx-anim{transition:transform .75s cubic-bezier(.76,0,.24,1),clip-path .75s cubic-bezier(.76,0,.24,1)}
+  html[data-aw] body.fx-anim{transition:transform .5s cubic-bezier(.32,.72,0,1),clip-path .5s cubic-bezier(.32,.72,0,1)}
+  html:not(.fx-menu) body.fx-anim{transition-duration:.35s}
   html.fx-menu,html.fx-leave{background:#000!important}
   html.fx-menu body{transform-origin:0 var(--fx-oy);transform:translateX(var(--fx-gap)) scale(var(--fx-s));cursor:pointer}
   html.fx-menu body *{pointer-events:none}
   html.fx-menu body.menu-open::before,html.fx-leave body::before{display:none!important}
   html.fx-menu body.menu-open{overflow:visible!important}
   html[data-aw] .menu-modal{inset:0 0 0 auto!important;width:var(--fx-pw)!important;border-radius:0!important;background:#000!important;color:#fff;padding:24px 36px 32px!important;animation:none!important;clip-path:none!important;z-index:1200}
-  html[data-aw] .menu-modal:not([hidden]) .menu-head{animation:fxFade .6s .25s both}
+  html[data-aw] .menu-modal:not([hidden]) .menu-head{animation:fxFade .3s .1s both}
   html[data-aw] .menu-modal .menu-nav{margin:auto 0 auto!important;padding:0!important}
-  html[data-aw] .menu-modal .menu-nav a{font-size:clamp(1.9rem,2.7vw,2.8rem)!important;font-weight:600!important;letter-spacing:-.03em;transform:none!important;transition:color .25s ease!important;animation:fxItem .7s cubic-bezier(.16,1,.3,1) both!important}
-  html[data-aw] .menu-modal .menu-nav a:nth-child(1){animation-delay:.22s!important}
-  html[data-aw] .menu-modal .menu-nav a:nth-child(2){animation-delay:.27s!important}
-  html[data-aw] .menu-modal .menu-nav a:nth-child(3){animation-delay:.32s!important}
-  html[data-aw] .menu-modal .menu-nav a:nth-child(4){animation-delay:.37s!important}
-  html[data-aw] .menu-modal .menu-nav a:nth-child(5){animation-delay:.42s!important}
-  html[data-aw] .menu-modal .menu-nav a:nth-child(6){animation-delay:.47s!important}
-  html[data-aw] .menu-modal .menu-nav a::before{display:inline-block!important;content:"";width:0;height:2px;margin:0;background:var(--accent,#FF4800);transform:none!important;transition:width .35s cubic-bezier(.16,1,.3,1),margin .35s cubic-bezier(.16,1,.3,1)!important}
+  html[data-aw] .menu-modal .menu-nav a{font-size:clamp(1.9rem,2.7vw,2.8rem)!important;font-weight:600!important;letter-spacing:-.03em;transform:none!important;transition:color .25s ease,translate .3s cubic-bezier(.23,1,.32,1)!important;animation:fxItem .35s cubic-bezier(.23,1,.32,1) both!important}
+  html[data-aw] .menu-modal .menu-nav a:nth-child(1){animation-delay:.08s!important}
+  html[data-aw] .menu-modal .menu-nav a:nth-child(2){animation-delay:.12s!important}
+  html[data-aw] .menu-modal .menu-nav a:nth-child(3){animation-delay:.15s!important}
+  html[data-aw] .menu-modal .menu-nav a:nth-child(4){animation-delay:.19s!important}
+  html[data-aw] .menu-modal .menu-nav a:nth-child(5){animation-delay:.21s!important}
+  html[data-aw] .menu-modal .menu-nav a:nth-child(6){animation-delay:.25s!important}
+  html[data-aw] .menu-modal .menu-nav a{position:relative;translate:0 0}
+  html[data-aw] .menu-modal .menu-nav a::before{display:block!important;content:"";position:absolute;left:-30px;top:50%;width:18px;height:2px;margin:0;background:var(--accent,#FF4800);transform:scaleX(0)!important;transform-origin:0 50%;transition:transform .3s cubic-bezier(.23,1,.32,1)!important}
   html[data-aw] .menu-modal .menu-nav a::after{display:none!important}
   html[data-aw] .menu-modal .menu-nav a:hover,html[data-aw] .menu-modal .menu-nav a:focus-visible{color:var(--accent,#FF4800)!important}
-  html[data-aw] .menu-modal .menu-nav a:hover::before,html[data-aw] .menu-modal .menu-nav a:focus-visible::before{width:18px;margin-right:12px}
-  html[data-aw] .menu-modal .menu-foot{border-top:1px solid rgba(255,255,255,.18)!important;animation:fxFade .6s .45s both}
+  html[data-aw] .menu-modal .menu-nav a:hover::before,html[data-aw] .menu-modal .menu-nav a:focus-visible::before{transform:scaleX(1)!important}
+  html[data-aw] .menu-modal .menu-nav a:hover,html[data-aw] .menu-modal .menu-nav a:focus-visible{translate:30px 0}
+  html[data-aw] .menu-modal .menu-foot{border-top:1px solid rgba(255,255,255,.18)!important;animation:fxFade .3s .22s both}
   html[data-aw] .menu-modal .menu-foot .seg{background:rgba(255,255,255,.1)}
   html[data-aw] .menu-modal .menu-foot .cta{background:var(--accent,#FF4800);color:#fff}
 }
-@keyframes fxItem{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes fxItem{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
 @keyframes fxFade{from{opacity:0}to{opacity:1}}
 /* ===== 로고: 페이지가 줄어들고 홈이 아래에서 올라온다 ===== */
 html.fx-leave body{transform-origin:50% var(--fx-oy);transform:scale(.92)}
@@ -70,7 +73,7 @@ JS=r"""<script id="fx-js">(function(){
         body.style.borderRadius='0';requestAnimationFrame(function(){root.classList.add('fx-menu');clip('22px')});
       }else if(root.classList.contains('fx-menu')){
         if(Math.abs(scrollY-keepY)>1)scrollTo({top:keepY,behavior:'instant'});root.classList.remove('fx-menu');clip('0.01px');
-        timer=setTimeout(function(){body.classList.remove('fx-anim');body.style.clipPath='';pinFixed(false);if(Math.abs(scrollY-keepY)>1)scrollTo({top:keepY,behavior:'instant'});if(window.__fxGo){var g=window.__fxGo;window.__fxGo=null;g()}},760);
+        timer=setTimeout(function(){body.classList.remove('fx-anim');body.style.clipPath='';pinFixed(false);if(Math.abs(scrollY-keepY)>1)scrollTo({top:keepY,behavior:'instant'});requestAnimationFrame(function(){if(Math.abs(scrollY-keepY)>1)scrollTo({top:keepY,behavior:'instant'})});if(window.__fxGo){var g=window.__fxGo;window.__fxGo=null;g()}},380);
       }
     };
     body.style.transition='';
@@ -79,7 +82,7 @@ JS=r"""<script id="fx-js">(function(){
     var block=function(e){if(!root.classList.contains('fx-menu'))return;if(e.target&&e.target.closest&&e.target.closest('#menu-modal'))return;e.preventDefault()};
     addEventListener('wheel',block,{passive:false});addEventListener('touchmove',block,{passive:false});
     addEventListener('keydown',function(e){if(!root.classList.contains('fx-menu'))return;if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' ','Spacebar'].indexOf(e.key)>-1&&!(e.target.closest&&e.target.closest('input,textarea')))e.preventDefault()});
-    addEventListener('scroll',function(){if(root.classList.contains('fx-menu')&&Math.abs(scrollY-keepY)>1)scrollTo({top:keepY,behavior:'instant'})},{passive:true});
+    addEventListener('scroll',function(){if((root.classList.contains('fx-menu')||body.classList.contains('fx-anim'))&&Math.abs(scrollY-keepY)>1)scrollTo({top:keepY,behavior:'instant'})},{passive:true});
     /* 줄어든 페이지를 누르면 닫기 */
     document.addEventListener('click',function(e){if(!root.classList.contains('fx-menu'))return;if(modal.contains(e.target))return;e.preventDefault();e.stopPropagation();closeBtn&&closeBtn.click()},true);
     /* 같은 페이지 안 링크: 닫힌 뒤에 이동 */
