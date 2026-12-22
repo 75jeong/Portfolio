@@ -75,7 +75,7 @@ TYPE14 = ('<style id="type-14">\n/* 읽는 글은 14px (대문자 라벨·태그
           'html[data-aw] .cs-media figcaption{font-size:14px!important;letter-spacing:.04em!important}\n'
           'html[data-aw] .sheet-body .case .cs-info .facts dt,html[data-aw] .facts dt{font-size:14px!important}\n'
           'html[data-aw] .step .k{font-size:14px!important}\n'
-          'html[data-aw] .sheet-body .case .cs-info .facts dd>span{font-size:inherit!important;line-height:inherit!important}\n'
+          'html[data-aw] .sheet-body .case .cs-info .facts dd>span{font-size:inherit!important;line-height:inherit!important;color:inherit!important}\n'
           'html[data-aw] footer .foot-priv{font-size:14px!important}\n'
           'html[data-aw] .works td:not(.p):not(.n){font-size:14px!important}\n</style>')
 s = add_style(s, TYPE14, 'type-14')

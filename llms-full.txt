@@ -16,7 +16,6 @@ URL: https://www.aftworks.com/work/rlwrld
 Summary: A brand drawn in pixels for a company building the foundation model behind robot hands.
 Client: RLWRLD
 Role: BX Designer, Web Designer & Front-end
-Stage: Early stage
 Scope: Logo, Visual identity, Website, Print
 Period: About 2 months, alongside the website
 The question: What shape should express the foundation of a robot AI company?
@@ -42,7 +41,6 @@ URL: https://www.aftworks.com/work/yoki
 Summary: Rereading "the rest of life" as YOKI: an experience service that suggests a new day for active seniors, from the brand to booking and admin.
 Product: YOKI
 Role: BX / Product Designer Brand, user screens and admin design
-Stage: Halted for client reasons
 Scope: Brand identity, Mobile web, Admin
 Team: One designer (me)
 The question: Can "the rest of life" mean the best time to enjoy, not the time that is left?
@@ -75,7 +73,6 @@ URL: https://www.aftworks.com/work/pikabon
 Summary: A light stick as a way for artists and fans to talk in light: PIKABON's brand renewal, from the concept to the guidelines.
 Client: PIKABON
 Role: BX Designer Brand concept, logo, guidelines, business cards
-Stage: Adopted and in use
 Scope: Brand identity, Guidelines, Business cards
 Team: As aftworks
 The question: What should a brand look like when artists and fans talk in light?
@@ -105,7 +102,6 @@ URL: https://www.aftworks.com/work/uline
 Summary: A U made of a wave and the next generation: the logo and identity for ULINE, a company bringing Korean culture products to Japan.
 Client: ULINE Inc.
 Role: BX Designer Symbol, logo, color, business cards
-Stage: Adopted
 Scope: Brand identity, Business cards
 Team: As aftworks
 The question: What shape can hold a company's name and purpose in one letter?
@@ -134,7 +130,6 @@ URL: https://www.aftworks.com/work/link
 Summary: A flag tilted at 30 degrees, moving forward with the client: the logo and identity for Link, a business partner company.
 Client: Link
 Role: BX Designer Logo, color, graphics
-Stage: Adopted
 Scope: Brand identity
 Team: As aftworks
 The question: How can a name carry the idea of moving forward with clients?
@@ -163,7 +158,6 @@ URL: https://www.aftworks.com/work/workspot
 Summary: Short shifts for hairdressers: at the proof-of-concept stage, I designed the brand, the screens for job seekers and the admin for salons.
 Client: WORKSPOT (WorkCanvas)
 Role: BX / Product Designer Brand, UI/UX, design for job seekers (B2C) and salons (B2B)
-Stage: Designed for the PoC stage
 Scope: Brand identity, Mobile web, Salon admin
 Team: One designer (me)
 The question: What flow lets stylists and salons meet on the right day, fastest?
@@ -197,7 +191,6 @@ URL: https://www.aftworks.com/work/shuttlepay
 Summary: Calling savings a "challenge": a proposal that rethinks the savings screens of ShuttlePay, a cashless service for children, from the home screen to the card design.
 Product: ShuttlePay（シャトルペイ）
 Role: Product Designer UX hypothesis, iOS app UI, card design
-Stage: Hiring work sample (not implemented)
 Scope: iOS app, Card design
 Team: One designer (me)
 The question: What does saving look like when a child wants to try it on their own?
@@ -231,7 +224,6 @@ URL: https://www.aftworks.com/work/pairs
 Summary: Romance feels a bit heavy, but you still want to meet someone: a proposal for Machitomo, a feature in the dating app Pairs for hanging out with people nearby.
 Product: Pairs（ペアーズ）
 Role: Product Designer Feature concept, iOS app UI
-Stage: Hiring work sample (not implemented)
 Scope: iOS app (feature proposal)
 Team: One designer (me)
 The question: How should an easy first meeting with someone nearby begin?
@@ -262,7 +254,6 @@ URL: https://www.aftworks.com/work/taxnap
 Summary: Sort your expenses with a swipe, no accounting knowledge needed: the UI/UX and style guide of a tax return app for freelancers, up to its official release.
 Client: Taxnap Inc.
 Role: Product Designer Foundation design up to the official release (UI/UX, style guide)
-Stage: Launched and running (renamed from swiswi to Taxnap)
 Scope: iOS / Android app, Style guide
 Team: One designer (me)
 The question: What makes a tax return anyone can finish in spare moments?
@@ -298,7 +289,6 @@ URL: https://www.aftworks.com/work/wealthpark
 Summary: An investment product page, rebuilt so each state of an offering tells you what you can do right now.
 Client: WealthPark Investment
 Role: Lead Designer Design and planning for an internal proposal
-Stage: Internal proposal (mostly approved, not launched)
 Scope: Product detail (mobile), State design, Simulation
 Team: One designer (me)
 The question: How can one product page hold what an investor needs to decide?
@@ -332,7 +322,6 @@ URL: https://www.aftworks.com/work/wplab
 Summary: An outward-facing media site that reads like a magazine, for an investment service whose old blog was being updated somewhere else.
 Client: WealthPark
 Role: Lead Designer Design and planning for an outward-facing media site
-Stage: Internal proposal (not launched)
 Scope: Web design (PC), Editorial layout, Content templates
 Team: One designer (me)
 The question: What does investment media people read to the end look like?
@@ -366,7 +355,6 @@ URL: https://www.aftworks.com/work/pokke
 Summary: A "deals chatbot" that tells you the lowest price and the points to earn while you shop as usual, from the brand and landing page to the browser extension and store assets.
 Client: Pokke, Inc.
 Role: BX / Product Designer Brand, landing page, extension and web screens, store assets
-Stage: Launched, since closed
 Scope: Brand identity, Landing page, Browser extension, Store assets
 Team: One designer (me)
 The question: How should deals reach people while they shop as usual?
@@ -399,7 +387,6 @@ URL: https://www.aftworks.com/work/kyash
 Summary: It was low on the business roadmap. I put "why build this" into words and shipped the balance widget anyway.
 Client: Kyash Inc.
 Role: Product Designer
-Stage: Growth
 Scope: iOS / Android Widget
 Team: Mobile team (10% rule)
 The question: What is the fastest way to check your balance right before paying?
@@ -442,7 +429,6 @@ URL: https://www.aftworks.com/work/croc
 Summary: A cross-border marketplace that connects overseas sellers with buyers in Japan across the language barrier, from the logo to the shop admin.
 Client: CRO-C Inc.
 Role: Designer Logo, buyer screens and shop admin design
-Stage: Ended before launch
 Scope: Logo, Web (PC / SP), Shop admin
 Team: Design, within the team
 The question: What should the screen show first so buying from abroad feels safe?
@@ -475,7 +461,6 @@ URL: https://www.aftworks.com/work/metajob
 Summary: A brand and a first front door, built together for a recruiting SaaS that started from zero.
 Client: METAJOB Inc.
 Role: Product Team Lead / Product Designer Design and planning for BX and the LP
-Stage: New business (0→1), beta launch
 Scope: Logo, Visual identity, Landing page, Print
 Team: 1 designer (me), 2 engineers
 The question: What kind of trust should a new business show from its first face?
@@ -510,7 +495,6 @@ URL: https://www.aftworks.com/work/one
 Summary: Snap a receipt, get ¥10. A fintech app where I cut every extra step so the money arrives fast.
 Client: ONE Financial
 Role: Chief Designer / Creative Director
-Stage: Pivot
 Scope: iOS, Web, Brand, Sales tools
 Team: 1 founder, 1 engineer, 1 designer
 The question: How do you keep the promise of "money right away" on screen?
@@ -542,7 +526,6 @@ URL: https://www.aftworks.com/work/onepay
 Summary: Your phone becomes the register. An app for taking card payments in person, with no card reader.
 Client: ONE Financial
 Role: Chief Designer / Creative Director
-Stage: Seed → Pre-Series A
 Scope: iOS, Brand, Merchant kit, Web
 Team: 1 founder, 1 engineer, 1 designer
 The question: What experience lets anyone start taking cards with just a phone?
@@ -577,7 +560,6 @@ URL: https://www.aftworks.com/work/aeon
 Summary: A corporate site for AEON.com, on desktop and smartphone, to announce a new name and the group's digital shift.
 Client: AEON.com Co., Ltd.
 Role: Designer Corporate site design (desktop and smartphone)
-Stage: Launched
 Scope: Corporate site, Responsive (PC / SP), Forms
 Team: One designer (me)
 The question: How can a new name come with a clear story of what the company does?
@@ -613,7 +595,6 @@ URL: https://www.aftworks.com/work/cookpadvideo
 Summary: Popular recipes and kitchen tricks, made easy to follow on video: I led the design of Cookpad's cooking video service, from the PC and smartphone layouts to the design guide.
 Client: Cookpad Inc.
 Role: Lead Designer PC and smartphone layouts, screen design, design guide
-Stage: PC and smartphone renewal
 Scope: Web (PC / SP), Design guide
 Team: As lead designer
 The question: How should a screen be laid out so people reach the video they want?
