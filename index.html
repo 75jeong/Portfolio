@@ -2190,7 +2190,8 @@ html[data-aw] :is(.menu-lang,.seg button,.pj-cta,.pj-back,.copy-mail,.badge,.men
 html[data-aw] a.pc:active{scale:.985}
 @media (prefers-reduced-motion:reduce){html[data-aw] :is(.menu-lang,.seg button,.pj-cta,.pj-back,.copy-mail,.badge,.menu-nav a,a.pc):active{scale:none}}
 </style>
-<style id="hero-type">
+<style id="hero-type">html[data-aw] .aw-h1,.aw-h1{display:contents}
+
 /* 히어로: 큰 타이포 + 점 격자 음파 배경, 사진은 경력 섹션 배경으로 (2026-12) */
 html[data-aw] header.aw-hero .aw-hl{grid-template-columns:1fr!important;row-gap:0}
 html[data-aw] header.aw-hero .aw-h{font-size:min(9.4vw,15.5vh)!important;line-height:.86!important;letter-spacing:-.055em!important}
@@ -2206,7 +2207,7 @@ html[data-aw] header.aw-hero .aw-h .ja,html[data-aw] header.aw-hero .aw-h .ko{fo
 html[data-aw] header.aw-hero .aw-side{grid-column:1!important;justify-self:start;text-align:left!important;max-width:520px;margin-top:36px}
 html[data-aw] header.aw-hero .aw-acts{justify-content:flex-start!important}
 html[data-aw] header.aw-hero .aw-lede{font-size:clamp(1.05rem,1.25vw,1.3rem);line-height:1.6}
-html[data-aw] header.aw-hero .aw-hl > :not(.aw-h):not(.aw-side){display:none}
+html[data-aw] header.aw-hero .aw-hl > :not(.aw-h):not(.aw-side):not(.aw-h1){display:none}
 @media (max-width:760px){
  html[data-aw] header.aw-hero{min-height:calc(100svh - var(--aw-frame) * 2)!important;justify-content:flex-end!important}
  html[data-aw] header.aw-hero .aw-h{font-size:14.2vw!important}
@@ -2274,8 +2275,8 @@ html[data-aw] header.aw-hero .aw-hl > :not(.aw-h):not(.aw-side){display:none}
 <div class="aw-coins" aria-hidden="true"></div>
 <canvas class="b-sonar" aria-hidden="true"></canvas>
 <div class="aw-hl">
-<h1 class="aw-h aw-l"><span class="aw-rv ja">画面ではなく、</span><span class="aw-rv en">Designing<br>business</span><span class="aw-rv ko">사업의 방향을</span></h1>
-<p class="aw-h aw-r"><span class="aw-rv ja">事業の判断を<br>デザインする。</span><span class="aw-rv en">decisions,<em>not just interfaces.</em></span><span class="aw-rv ko">함께 디자인한다.</span></p>
+<h1 class="aw-h1"><span class="aw-h aw-l"><span class="aw-rv ja">画面ではなく、</span><span class="aw-rv en">Designing<br>business</span><span class="aw-rv ko">사업의 방향을</span></span>
+<span class="aw-h aw-r"><span class="aw-rv ja">事業の判断を<br>デザインする。</span><span class="aw-rv en">decisions,<em>not just interfaces.</em></span><span class="aw-rv ko">함께 디자인한다.</span></span></h1>
 <div class="aw-side"><p class="aw-lede"><span class="ja">このポートフォリオは、ビジネスの成果を生んだ「なぜそう決めたのか」の記録です。</span><span class="en">What moved the business was never the size of the output. It was the judgement behind each call. This portfolio is the record of those calls.</span><span class="ko">이 포트폴리오는 비즈니스 결과를 만든<br>“왜 그렇게 결정했는가”에 대한 기록입니다.</span></p>
 <div class="aw-acts"><a class="aw-pill aw-solid" data-arrow href="https://cal.com/jeong75/30min"><span class="ja">1:1で相談する</span><span class="en">Book a 1:1</span><span class="ko">1:1 상담 예약</span></a><a class="aw-pill aw-ghost" data-arrow href="/jeongjinho-cv.html" target="_blank" rel="noopener"><span class="ja">CVを見る</span><span class="en">Download CV</span><span class="ko">CV 보기</span></a></div></div>
 </div>
