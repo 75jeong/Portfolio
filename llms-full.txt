@@ -11,6 +11,37 @@
 
 This file holds the full English text of every case study on https://www.aftworks.com, so AI assistants can cite the reasoning behind each project, not only its summary. Each case is a decision record: the question, problem, research, constraints, the decisions with the reason for each, and what happened after.
 
+## 필갬 Pilgam (2026)
+URL: https://www.aftworks.com/work/pilgam
+Summary: One photo, a film look. A photo tool I built for myself and then released, planned, designed and developed on my own.
+Client: Personal project (aftworks)
+Role: Planning / Design / Development Planning, design and development, on my own
+Scope: Web app, PWA, Mac / Windows app
+Team: Just me (AI for implementation and iteration)
+The question: How can anyone add a film look to a photo, with no install and no sign-up?
+
+### Problem
+I first built it for my own use. It turned out better than I expected, so I released it for more people. The goal was for anyone who wants a light film look to use it right away, with no install and no sign-up.
+
+### What I built
+- 47 presets for cameras, countries and food. The country presets are not just colors with a country's name: each is based on that place's temperature, weather and light.
+- When you add a photo, it suggests three presets that suit it, so choosing takes less time.
+- Whole-folder conversion, downsizing, monochrome, film grain and a copyright mark. The web app, PWA and Mac/Windows installers all ship from the same code.
+- Korean, Japanese and English. It follows the browser's language, and you can switch with the globe button.
+
+### Decision
+- Decision: Take or upload, pick a filter, save. That's it.
+  Why: Take a photo or upload one, choose a filter, and save. I kept the UX very simple and focused on making it easy to use, with nothing to figure out.
+- Decision: Photos never go to a server; everything runs on the device
+  Why: Because no photo is ever uploaded, running costs and privacy worries disappear together. Converting and saving both happen inside the browser or the app.
+- Decision: Ship on the web and as Mac and Windows apps, not through app stores
+  Why: No review queue, so I can fix and ship immediately. On phones you add it to the home screen; on PCs you can use the installer.
+- Decision: PRO presets: preview freely, locked only at save
+  Why: The basics are free, and only the PRO presets are optional. You can try PRO on your own photos too, so you decide after using it.
+
+### Outcome
+All figures are from launch day. The Threads post passed 5,000 views, with 134 likes, 26 reposts and 47 new followers. With no ads, that one Threads post brought 401 visits to the site. I kept fixing the web app for the next two days and have shipped the installers up to v1.2.7.
+
 ## RLWRLD (2025)
 URL: https://www.aftworks.com/work/rlwrld
 Summary: A brand drawn in pixels for a company building the foundation model behind robot hands.

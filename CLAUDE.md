@@ -8,3 +8,4 @@ UI를 만들거나 고치기 전에 반드시 DESIGN.md를 읽고, 규칙과 다
 - 쓰지 않는 에셋은 `_archive/`로 옮겼다. `tools/ src/ old/ cv/ _archive/ Claude outputs/`는 `.vercelignore`로 배포 제외.
 - 예전 `/cv/*` 주소는 vercel.json에서 `/work/*`, `/projects`, `/`로 리다이렉트한다.
 - AI 검색용 `llms-full.txt`(케이스 전문, 영어)와 `llms.txt` 목록은 `python3 tools/build-llms.py .`로 src/cases.html에서 만든다. 케이스를 고치면 build-work.py와 함께 실행.
+
